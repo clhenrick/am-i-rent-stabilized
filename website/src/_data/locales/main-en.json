@@ -3,13 +3,17 @@
     "begin": "Begin",
     "next": "Next"
   },
+  "slide_role": "slide",
+  "modal_close": "close",
   "slide01": {
+    "position": "1 of 9",
     "h1": "Half of All Apartments in NYC Are Rent Stabilized.",
     "subhead": "Find out if yours is one of them.",
     "landing": "Or jump ahead to",
     "go_step_4": "When you receive your rent history"
   },
   "slide02": {
+    "position": "2 of 9",
     "h2": "First, let's have your building address and borough.",
     "privacy": "We won't share this information or use it commercially.",
     "form": {
@@ -24,10 +28,12 @@
     "search": "Search"
   },
   "slide03": {
+    "position": "3 of 9",
     "checking": "Checking...",
     "p": "This will only take a moment."
   },
   "slide04": {
+    "position": "4 of 9",
     "yes": {
       "h2": "Your apartment <em>might be</em> rent stabilized!",
       "p": "But there's only one way to know for sure, so keep reading."
@@ -41,6 +47,7 @@
     }
   },
   "slide05": {
+    "position": "5 of 9",
     "h2": "Request your rent history from the NY Department of Homes and Community Renewal.",
     "online": "Online at",
     "hcr_ny_gov": "HCR.NY.Gov",
@@ -51,15 +58,19 @@
     "mailed": "It will be mailed to your apartment."
   },
   "slide06": {
+    "position": "6 of 9",
     "h2": "After requesting your rent history, add a reminder to your calendar.",
     "arrive": "It shouldn't take more than a week to arrive in the mail",
     "friends": "Meanwhile, have your friends and neighbors check their apartments too!"
   },
   "slide07": {
+    "position": "7 of 9",
+    "sample_alt": "Sample rent history from NY DHCR. RS in the Apartment Status column means rent stabilized.",
     "h2": "Once you receive it, look at what previous tenants paid and if their rent was stabilized.",
     "p": "View a sample rent history."
   },
   "slide08": {
+    "position": "8 of 9",
     "h2": "If they were paying a lot less than you are, here's how to take action:",
     "option01": "Option 1:",
     "no_local_tr": {
@@ -76,6 +87,7 @@
     "p2": "But be aware that your landlord will be notified when you file a complaint."
   },
   "slide09": {
+    "position": "9 of 9",
     "h2": "Nice Work!",
     "start": "Start Over",
     "learn": "Learn More",

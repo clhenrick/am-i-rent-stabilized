@@ -3,13 +3,17 @@
     "begin": "Inicio",
     "next": "Siguiente"
   },
+  "slide_role": "diapositiva",
+  "modal_close": "cerrar",
   "slide01": {
+    "position": "1 de 9",
     "h1": "La Mitad de Todos Los Apartamentos en la Ciudad de Nueva York Tienen Renta Estabilizada.",
     "subhead": "Descubra si el suyo es uno de ellos.",
     "landing": "O salte este paso hasta",
     "go_step_4": "Una vez recibido el historial de renta"
   },
   "slide02": {
+    "position": "2 de 9",
     "h2": "Primero, escriba la dirección del edificio y el distrito donde se encuentra.",
     "privacy": "No compartiremos su información, tampoco será usada con propósitos comerciales.",
     "form": {
@@ -24,10 +28,12 @@
     "search": "Búsqueda"
   },
   "slide03": {
+    "position": "3 de 9",
     "checking": "Verificando...",
     "p": "Esto tomará unos momentos."
   },
   "slide04": {
+    "position": "4 de 9",
     "yes": {
       "h2": "¡El apartamento <em>podría</em> tener renta estabilizada!",
       "p": "Pero, hay solo una manera de asegurarse, siga leyendo."
@@ -41,6 +47,7 @@
     }
   },
   "slide05": {
+    "position": "5 de 9",
     "h2": "Para solicitar el historial de renta de su apartamento al Departamento de Viviendas y Renovación de Comunidades de Nueva York.",
     "online": "En línea en",
     "hcr_ny_gov": "HCR.NY.Gov",
@@ -51,15 +58,19 @@
     "mailed": "El historial llegará por correo."
   },
   "slide06": {
+    "position": "6 de 9",
     "h2": "Después de solicitar el historial de renta añada un recordatorio a su calendario.",
     "arrive": "Crear un recordatorio en su calendario.",
     "friends": "El historial debe llegar en menos de una semana. Mientras tanto, haga que sus amigos y vecinos soliciten uno también."
   },
   "slide07": {
+    "position": "7 de 9",
+    "sample_alt": "Ejemplo de historial de renta del DHCR de Nueva York. La columna Apartment Status indica el estado del apartamento. RS significa renta estabilizada.",
     "h2": "Una vez recibido el historial, se puede leer lo que inquilinos anteriores pagaban y si la renta se encontraba estabilizada anteriormente.",
     "p": "Ver un ejemplo de historial de renta."
   },
   "slide08": {
+    "position": "8 de 9",
     "h2": "Si los inquilinos anteriores pagaban mucho menos de lo que se paga ahora, seguir estos pasos:",
     "option01": "Opción 1:",
     "no_local_tr": {
@@ -76,6 +87,7 @@
     "p2": "Importante: El propietario de su apartamento será notificado que usted tomó dicha acción. "
   },
   "slide09": {
+    "position": "9 de 9",
     "h2": "¡Buen Trabajo!",
     "start": "Empezar de nuevo",
     "learn": "Aprenda más",

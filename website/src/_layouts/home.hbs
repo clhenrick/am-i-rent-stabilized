@@ -14,7 +14,11 @@ isHomepage: true
 {{!-- rent history modal dialog --}}
 {{#>modal_dialog className="modal--rent-history"}}
   <div class="modal--content">
-    <img class="modal--rent-history-img" src="/assets/png/sample-rent-history.png">
+    <img
+      class="modal--rent-history-img"
+      src="/assets/png/sample-rent-history.png"
+      alt="{{main.slide07.sample_alt}}"
+    >
   </div>
 {{/modal_dialog}}
 
@@ -31,10 +35,8 @@ isHomepage: true
         class="slide"
         tabindex="-1"
         role="group"
-        {{!-- TODO: add translations for aria-roledescription --}}
-        aria-roledescription="slide"
-        {{!-- TODO: add translations for aria-label --}}
-        aria-label="1 of 9"
+        aria-roledescription="{{main.slide_role}}"
+        aria-label="{{main.slide01.position}}"
         id="slide-1"
       >
         <aside class="mobile">
@@ -66,10 +68,8 @@ isHomepage: true
         tabindex="-1"
         id="slide-2"
         role="group"
-        {{!-- TODO: add translations for aria-roledescription --}}
-        aria-roledescription="slide"
-        {{!-- TODO: add translations for aria-label --}}
-        aria-label="2 of 9"
+        aria-roledescription="{{main.slide_role}}"
+        aria-label="{{main.slide02.position}}"
       >
         <div class="centered v-centered">
           <h2 id="slide-2-title" class="font-style-hero step">{{ main.slide02.h2 }}</h2>
@@ -83,10 +83,8 @@ isHomepage: true
         tabindex="-1"
         id="slide-3"
         role="group"
-        {{!-- TODO: add translations for aria-roledescription --}}
-        aria-roledescription="slide"
-        {{!-- TODO: add translations for aria-label --}}
-        aria-label="3 of 9"
+        aria-roledescription="{{main.slide_role}}"
+        aria-label="{{main.slide03.position}}"
       >
         <div class="centered v-centered">
           <h2 id="slide-3-title" class="font-style-hero checking"> {{ main.slide03.checking }} </h2>
@@ -100,10 +98,8 @@ isHomepage: true
         tabindex="-1"
         id="slide-4"
         role="group"
-        {{!-- TODO: add translations for aria-roledescription --}}
-        aria-roledescription="slide"
-        {{!-- TODO: add translations for aria-label --}}
-        aria-label="4 of 9"
+        aria-roledescription="{{main.slide_role}}"
+        aria-label="{{main.slide04.position}}"
       >
         <div class="centered v-centered">
           <div class="yes hidden">
@@ -131,10 +127,8 @@ isHomepage: true
         tabindex="-1"
         id="slide-5"
         role="group"
-        {{!-- TODO: add translations for aria-roledescription --}}
-        aria-roledescription="slide"
-        {{!-- TODO: add translations for aria-label --}}
-        aria-label="5 of 9"
+        aria-roledescription="{{main.slide_role}}"
+        aria-label="{{main.slide05.position}}"
       >
         <div class="centered v-centered">
           <h2 id="slide-5-title">{{main.slide05.h2}}</h2>
@@ -176,10 +170,8 @@ isHomepage: true
         tabindex="-1"
         id="slide-6"
         role="group"
-        {{!-- TODO: add translations for aria-roledescription --}}
-        aria-roledescription="slide"
-        {{!-- TODO: add translations for aria-label --}}
-        aria-label="6 of 9"
+        aria-roledescription="{{main.slide_role}}"
+        aria-label="{{main.slide06.position}}"
       >
         <div class="centered v-centered">
           <h2 id="slide-6-title" class="font-style-hero check-it">{{main.slide06.h2}}</h2>
@@ -202,10 +194,8 @@ isHomepage: true
         tabindex="-1"
         id="slide-7"
         role="group"
-        {{!-- TODO: add translations for aria-roledescription --}}
-        aria-roledescription="slide"
-        {{!-- TODO: add translations for aria-label --}}
-        aria-label="7 of 9"
+        aria-roledescription="{{main.slide_role}}"
+        aria-label="{{main.slide07.position}}"
       >
         <div class="centered v-centered">
           <h2 id="slide-7-title">{{main.slide07.h2}}</h2>
@@ -214,7 +204,7 @@ isHomepage: true
             height="190"
             src="/assets/png/sample-rent-history-thumb.png"
             {{!-- TODO: add translations for alt text --}}
-            alt="Sample rent history provided by the NY DHCR. The letters RS under the Apartment Status column means rent stabilized."
+            alt="{{main.slide07.sample_alt}}"
           >
           <p class="view-sample">
             <button
@@ -236,10 +226,8 @@ isHomepage: true
         tabindex="-1"
         id="slide-8"
         role="group"
-        {{!-- TODO: add translations for aria-roledescription --}}
-        aria-roledescription="slide"
-        {{!-- TODO: add translations for aria-label --}}
-        aria-label="8 of 9"
+        aria-roledescription="{{main.slide_role}}"
+        aria-label="{{main.slide08.position}}"
       >
         <div class="centered v-centered">
           <h2 id="slide-8-title">{{main.slide08.h2}}</h2>
@@ -282,10 +270,8 @@ isHomepage: true
         tabindex="-1"
         id="slide-9"
         role="group"
-        {{!-- TODO: add translations for aria-roledescription --}}
-        aria-roledescription="slide"
-        {{!-- TODO: add translations for aria-label --}}
-        aria-label="9 of 9"
+        aria-roledescription="{{main.slide_role}}"
+        aria-label="{{main.slide09.position}}"
       >
         <div class="centered v-centered">
           <h2 id="slide-9-title" class="font-style-hero end">{{main.slide09.h2}}</h2>
